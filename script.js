@@ -847,33 +847,39 @@ const clusters = {
       learningGoals: [
         {
           id: "A1",
-          description: "A1",
+          description:
+            "The student understands that all forces arise out of an interaction between two objects.",
         },
         {
           id: "A2",
-          description: "A2",
+          description:
+            "The student understands that the force pairs are equal in magnitude.",
         },
         {
           id: "A3",
-          description: "A3",
-        },
-        {
-          id: "A4",
-          description: "A4",
+          description:
+            "The student understands that the force pairs are opposite in direction.",
         },
       ],
       misconceptions: [
         {
+          id: "B4",
+          description:
+            "Equal force pairs are identified, but both forces are shown as acting on only one of the objects in the pair",
+        },
+        {
           id: "B5",
-          description: "B5",
+          description:
+            "The effects of a force are used as an indication of the relative magnitudes of the forces in an interaction.",
         },
         {
           id: "B6",
-          description: "B6",
+          description:
+            "The forces in a force pair do not have equal magnitude because the objects are dissimilar in some property (e.g., bigger, stronger, faster).",
         },
         {
           id: "B9",
-          description: "B9",
+          description: "Inanimate/passive objects cannot exert a force.",
         },
       ],
     },

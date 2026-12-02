@@ -10,37 +10,37 @@ const clusters = {
         {
           id: "A1",
           description:
-            "As sample size increases, standard errors decrease and the sampling distribution becomes more packed.",
+            "Students understand that as sample size increases, standard errors of sampling distribution become smaller, sampling distribution will become more packed.",
         },
         {
           id: "A2",
           description:
-            "As sample size increases, the sampling distribution approaches normal and does not mirror the population.",
+            "Students understand that as sample size increases, sampling distribution will be closer to normal distribution (it does not mirror population distribution).",
         },
         {
           id: "A3",
           description:
-            "The mean of the sampling distribution equals the population mean.",
+            "Students understand that the mean of a sampling distribution equals population mean.",
         },
         {
           id: "A4",
           description:
-            "Confidence level is the percentage of intervals capturing the parameter across repeated samples.",
+            "Students can correctly interpret the confidence level as the percentage of times (i.e., understand the implications of replications).",
         },
         {
           id: "A5",
           description:
-            "A confidence interval estimates a population parameter, not a sample statistic.",
+            "Students understand CI is used to capture true population parameter, not sample statistics.",
         },
         {
           id: "A6",
           description:
-            "Confidence interval width increases as confidence level increases.",
+            "Students understand the relationship between CI width and critical value.",
         },
         {
           id: "A7",
           description:
-            "Confidence interval width increases when standard error increases.",
+            "Students understand the relationship between CI width and standard error.",
         },
       ],
 
@@ -48,52 +48,51 @@ const clusters = {
         {
           id: "B8",
           description:
-            "Sampling distribution is the same as sample distribution.",
+            "Sampling distribution is derived from a single dataset or is the same as sample distribution.",
         },
         {
           id: "B9",
-          description:
-            "Sampling distribution mirrors the population distribution.",
+          description: "Sampling distribution mirrors population distribution.",
         },
         {
           id: "B10",
           description:
-            "Larger samples make the sampling distribution more spread out.",
+            "As sample size increases, sampling distribution will be more spread out.",
         },
         {
           id: "B11",
           description:
-            "Larger samples make the sampling distribution closer to the population distribution.",
+            "As sample size increases, sampling distribution will be closer to population distribution  (too general, LLM frequently map students’ reasoning to B11 even though the evidence is not direct or sufficient).",
         },
         {
           id: "B12",
           description:
-            "Sampling distribution is always normal regardless of sample size.",
+            "Sampling distribution of sample mean will always follow a normal distribution regardless of sample size or population distribution shape.",
         },
         {
           id: "B13",
           description:
-            "Mean of the sampling distribution depends on sample size.",
+            "The mean of the sampling distribution depends on sample size.",
         },
         {
           id: "B14",
           description:
-            "A larger sample mean is always closer to the population mean.",
+            "For any particular sample, sample mean from a larger sample size will always be closer to mean (misunderstand the randomness in sample means).",
         },
         {
           id: "B15",
           description:
-            "A confidence interval is a probability statement about a specific interval.",
+            "CI is interpreted as probabilities of including either true population means or whichever to be inferred about.",
         },
         {
           id: "B16",
           description:
-            "Confidence intervals estimate sample statistics rather than population parameters.",
+            "CI estimates sample statistics (e.g., mean) or true scores or sample data instead of population parameters.",
         },
         {
           id: "B17",
           description:
-            "Higher confidence means a more precise, shorter confidence interval.",
+            "Higher confidence leads to more precise estimate, and hence shorter interval.",
         },
       ],
     },
